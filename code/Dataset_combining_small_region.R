@@ -20,6 +20,5 @@ dat_part6 <- read.csv(file.path(data_dir, "dat_8520_small_area_300_by_300_smooth
 
 dat <- rbind(dat_part1, dat_part2, dat_part3, dat_part4, dat_part5, dat_part6)
 
-
 # save the data as the file used for the analysis
 write.csv(dat, file.path(data_dir, "dat_8520_small_area_300_by_300_smoothed_integered_standardized.csv"))
