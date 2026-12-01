@@ -51,12 +51,13 @@ Each script checks for missing packages and installs them when it starts. `paral
 
 ## Run order
 
-1. In every script, set `working_dir` to this repository on your machine, then run the script. The placeholder is `C:/Users/YourName/Documents/Spatio-Temporal_Dynamics_in_Invasive_Tree`.
-2. Merge the data with `code/Dataset_combining_small_region.R`.
-3. Fit the PDE model with `code/MCMC_real_data.R`.
-4. Predict from the PDE fit with `code/Prediction_PDE_real_data.R`.
-5. Fit the benchmarks with `code/GAM_real_data.R`, `code/RT_real_data.R`, and `code/INLA_real_data.R`, then compute prediction uncertainty with `code/Prediction_uncertainty_GAM_real_data.R` and `code/Prediction_uncertainty_RT_real_data.R`.
-6. Compare the models with `code/Plot_prediction_real_data.R`.
+In every script, set `working_dir` to this repository on your machine, then run the script. The placeholder is `C:/Users/YourName/Documents/Spatio-Temporal_Dynamics_in_Invasive_Tree`.
+
+1. Merge the data with `code/Dataset_combining_small_region.R`.
+2. Fit the PDE model with `code/MCMC_real_data.R`.
+3. Predict from the PDE fit with `code/Prediction_PDE_real_data.R`.
+4. Fit the benchmarks with `code/GAM_real_data.R`, `code/RT_real_data.R`, and `code/INLA_real_data.R`, then compute prediction uncertainty with `code/Prediction_uncertainty_GAM_real_data.R` and `code/Prediction_uncertainty_RT_real_data.R`.
+5. Compare the models with `code/Plot_prediction_real_data.R`.
 
 `Comparison_different_MCMC_initial_values.R` is optional, after one MCMC fit, it compares that chain with two additional MCMC runs started from different initial values. 
 
